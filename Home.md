@@ -1,4 +1,4 @@
 # Welcome to the Insect wiki!
-## Running the project locally
-- development environment VM
-- manual installation - no VM
+## Running the project development environment
+- VBOX self-contain image - rapid start - recommended
+- manual installation - advanced
