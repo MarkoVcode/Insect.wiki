@@ -1,0 +1,1 @@
+# development environment manual setup
