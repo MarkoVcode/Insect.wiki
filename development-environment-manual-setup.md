@@ -32,7 +32,8 @@ To run the project locally three services needs to be executed (make sure that R
 ### IDEs and debugging
 For nodeJS running and debugging I strongly recommend http://code.visualstudio.com  
 For running and debugging java project https://www.jetbrains.com/idea  
-
+The code is making use of http://editorconfig.org  
+Make sure that your IDE is supporting _.editorconfig_. Some IDEs might need a plugin installed for that to work.
 
 
 
