@@ -12,7 +12,7 @@ When accessing the application through "localhost" rather than remote IP "192.16
 `//private static String HOST_IP = "localhost";`
 
 
-When running on development environment the application uses following ports:
+Development environment uses following ports:
 
 1. **8088** - web interface
 1. **3333** - web sockets service
