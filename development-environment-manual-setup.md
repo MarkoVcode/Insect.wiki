@@ -26,6 +26,9 @@ To run the project locally three services needs to be executed (make sure that R
 1. Execute webapplication service:  
 `ins_webapp/src/main/java/org/scg/webapp/run/WebappDriver.java`  
 
+### Configuring application
+[Basic application configuration](configuring application)
+
 ### IDEs and debugging
 For nodeJS running and debugging I strongly recommend http://code.visualstudio.com  
 For running and debugging java project https://www.jetbrains.com/idea  
